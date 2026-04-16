@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Ayushi ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: black;
+      font-family: Arial, sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+
+    .container {
+      display: flex;
+      height: 100vh;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .left {
+      max-width: 50%;
+    }
+
+    .left h1, .left h2 {
+      color: #ff4da6;
+    }
+
+    .left h1 {
+      font-size: 40px;
+    }
+
+    .left h2 {
+      font-size: 30px;
+      margin-top: 10px;
+    }
+
+    .para {
+      margin-top: 20px;
+      font-size: 16px;
+      line-height: 1.7;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 4s;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff4da6;
+      border: none;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 20px;
+    }
+
+    .btn:hover {
+      background: #ff1a8c;
+    }
+
+    .right img {
+      width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px #ff4da6;
+      opacity: 0;
+      animation: fadeIn 2s forwards;
+      animation-delay: 3s;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    /* 💗 Hearts */
+    .hearts span {
+      position: absolute;
+      color: #ff4da6;
+      font-size: 20px;
+      animation: float 10s linear infinite;
+      bottom: -50px;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+
+    /* Cursor */
+    .cursor {
+      border-right: 2px solid #ff4da6;
+      animation: blink 0.7s infinite;
+      padding-right: 5px;
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="hearts">
+  <span style="left:10%;">❤️</span>
+  <span style="left:20%; animation-duration:8s;">❤️</span>
+  <span style="left:30%; animation-duration:12s;">❤️</span>
+  <span style="left:40%; animation-duration:6s;">❤️</span>
+  <span style="left:50%; animation-duration:10s;">❤️</span>
+  <span style="left:60%; animation-duration:14s;">❤️</span>
+  <span style="left:70%; animation-duration:7s;">❤️</span>
+  <span style="left:80%; animation-duration:11s;">❤️</span>
+  <span style="left:90%; animation-duration:9s;">❤️</span>
+</div>
+
+<div class="container">
+
+  <div class="left">
+    <h1 id="line1" class="cursor"></h1>
+    <h2 id="line2"></h2>
+
+    <!-- 💖 YOUR PARAGRAPH -->
+    <div class="para">
+      <b>Hi, happiest birthday to my lady 💖</b><br><br>
+
+      I love you very, very, very much…  
+      I can’t even imagine how happy I am with you.<br><br>
+
+      Chunnu, you are the first person with whom I’ve ever been this open.  
+      And I think you’ll be the last too…  
+      because I don’t have the courage to trust anyone after you,  
+      and you know that as well as I do.<br><br>
+
+      Chunnu, I want you to be the happiest girl on earth —  
+      not just because you are mine,  
+      but because you truly deserve all the happiness in the world.<br><br>
+
+      I just want you to be happy…  
+      I love you, my girl…  
+      my beautiful girl ❤️
+    </div>
+
+    <button class="btn" onclick="nextPage()">Click me</button>
+  </div>
+
+  <div class="right">
+    <img src="her.jpg" alt="Ayushi">
+  </div>
+
+</div>
+
+<script>
+  const text1 = "Happy Birthday to my very special girl 💖";
+  const text2 = "Ayushi (Chunnu) ❤️";
+
+  let i = 0;
+  let j = 0;
+
+  function typeLine1() {
+    if (i < text1.length) {
+      document.getElementById("line1").innerHTML += text1.charAt(i);
+      i++;
+      setTimeout(typeLine1, 50);
+    } else {
+      document.getElementById("line1").classList.remove("cursor");
+      typeLine2();
+    }
+  }
+
+  function typeLine2() {
+    if (j < text2.length) {
+      document.getElementById("line2").innerHTML += text2.charAt(j);
+      j++;
+      setTimeout(typeLine2, 50);
+    }
+  }
+
+  function nextPage() {
+    window.location.href = "page2.html";
+  }
+
+  window.onload = typeLine1;
+</script>
+
+</body>
+</html>

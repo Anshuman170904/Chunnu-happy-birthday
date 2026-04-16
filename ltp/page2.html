@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: white;
+        }
+
+        .section {
+            display: flex;
+            height: 100vh;
+        }
+
+        .left, .right {
+            flex: 1;
+            padding: 20px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+            border: 8px solid #ff6f91;
+            border-radius: 20px;
+            box-shadow: 0 0 25px rgba(255, 105, 135, 0.6);
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            transition: 0.4s;
+        }
+
+        .text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 20px;
+            max-width: 500px;
+            line-height: 1.6;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: white;
+            color: #ff4d6d;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ffe6ea;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- FIRST SECTION -->
+<div class="section">
+    <div class="left">
+        <img src="photo1.jpg">
+    </div>
+
+    <div class="right text">
+        <h1>Hey Bache ❤️</h1>
+        <p>
+            Hey bache, I know that suddenly this year we are apart, like in a long-distance relationship.  
+            I know it won’t be that difficult, but yeah, it’s going to be a little hard sometimes.  
+            But trust me, I’m going to tell you everything about my day-to-day life.  
+            I’ll make sure I always try my best to make you feel loved and happy ❤️
+        </p>
+    </div>
+</div>
+
+<!-- SECOND SECTION -->
+<div class="section">
+    <div class="left text">
+        <p>
+            I miss you so much, literally you have no idea bache.  
+            And yeah, I was and I am always excited for your birthday, but this time there were many things—Allen, long distance, and some other problems.  
+            I wasn’t able to show you that excitement properly.  
+            But believe me, I am the happiest person on your birthday, just seeing you smile ❤️
+        </p>
+
+        <button onclick="window.location.href='page3.html'">
+            Last Surprise 👀
+        </button>
+    </div>
+
+    <div class="right">
+        <img src="photo2.jpg">
+    </div>
+</div>
+
+</body>
+</html>
